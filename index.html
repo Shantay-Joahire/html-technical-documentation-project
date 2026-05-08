@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Technical Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- LEFT MENU SECTION -->
+        <nav class="sidebar">
+            <div id="user-info">
+                <img src="assets/ProfPic.png" id="user-img">
+                <h3>Shantay Joahire sjoahire@stu.ucc.edu.jm</h3>
+               
+            </div>
+            
+            
+
+            <h2>Documentation Menu</h2>
+            <ul>
+                <li><a href="#creator">Introduction of Creator</a></li>
+                <li><a href="#html">What is HTML?</a></li>
+                <li><a href="#css">What is CSS?</a></li>
+                <li><a href="#js">What is JavaScript?</a></li>
+                <li><a href="#form">How to Create a Survey Form</a></li>
+            </ul>
+        </nav>
+
+        <!-- RIGHT CONTENT SECTION -->
+        <main class="content">
+
+            <!-- INTRO SECTION -->
+            <section id="creator">
+                <h2 style="text-align: center">Meet The Developer</h2>
+                <div class="intro-container">
+                    <img src="assets/profile%20Image.jpg" alt="My Photo" class="profile-img">
+                    <div class="intro-text">
+                        <h1>Shantay Joahire</h1>
+                        <p >Hello, my name is <span>Shantay Joahire</span>. I am the creator and designer of this webpage where you will learn the basics about HTML , CSS and JS. I enjoy web development and learning new technologies.I hope you learn something new along the way.</p>
+                        <p><a href="resume/index.html" target="_blank">Click here to view my résumé</a></p>
+                    </div>
+                </div>
+            </section>
+  <!-- Each section contains pre code that shows examples of how to implement the concepts in the documentation  -->
+            <!-- HTML SECTION  -->
+            <section id="html">
+                <h2>What is HTML?</h2>
+                <p>HTML stands for Hypertext Markup Language. It is the standard language used to create webpages and structure content on the web.It uses tags and elements to define headings, paragraphs, images, links, and other components that browsers display on the screen.</p>
+                <ul>
+                    <li>HTML is the foundation of all web pages.</li>
+                    <li>It uses tags to define the structure and content.</li>
+                    <li>HTML is platform-independent and runs on all browsers.</li>
+                </ul>
+                <p> Below is an example of how to make your first website in html using the basics</p>
+                <pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My First Webpage&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;h1&gt;Welcome to My Webpage.This is a heading 1 title&lt;/h1&gt;
+    &lt;p&gt;This is a simple HTML page with a heading and a paragraph.&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+                <p><a href="https://www.w3schools.com/html/html_examples.asp" target="_blank">Visit this HTML example website</a></p>
+            </section>
+
+            <!-- CSS SECTION -->
+            <section id="css">
+                <h2>What is CSS?</h2>
+                <p>CSS (Cascading Style Sheets) is a language designed to simplify the process of making web pages presentable.</p>
+                <ul>
+                    <li>It allows you to apply styles to HTML documents by prescribing colors, fonts, spacing, and positioning.</li>
+                    <li>The main advantages are the separation of content (in HTML) and styling (in CSS) and the same CSS rules can be used across all pages and not have to be rewritten.</li>
+                    <li>HTML uses tags, and CSS uses rule sets</li>
+                    <li>CSS styles are applied to the HTML element using selectors.</li>
+                </ul>
+                <h3>Why we use CSS</h3>
+                <ul>
+                    <li>Saves Time: Write CSS once and reuse it across multiple HTML pages.</li>
+                    <li>Easy Maintenance: Change the style globally with a single modification.</li>
+                    <li>Search Engine Friendly: Clean coding technique that improves readability for search engines.</li>
+                    <li>Superior Styles: Offers a wider array of attributes compared to HTML.</li>
+                    <li>Offline Browsing: CSS can store web applications locally using an offline cache, allowing offline viewing.</li>
+                </ul>
+                <h3>Rules and Syntax </h3>
+                <p>The CSS syntax defines how CSS rules are written so that browsers can interpret and apply them to HTML elements.</p>
+                <img src="https://media.geeksforgeeks.org/wp-content/uploads/20251018150341183638/diagram_of_a_css_rule.webp">
+                <p><b>Selector:</b> Targets the HTML element "h1" to apply styles.
+<br><b>Declaration Block:</b> Enclosed in curly braces { }, contains one or more declarations.
+<br><b>Property:</b> Specifies the style attribute, here "color" for text color.
+<br><b>Value: </b>Defines the property's setting, here "blue" for the text hue.
+<br><b>Overall Structure:</b> Forms a complete CSS rule: h1 { color: blue; }, styling h1 headings blue.</p>
+                <h3>Types of css </h3>
+                <p>CSS can be implemented in three different ways:</p>
+                <ol>
+                    <li>In-line: applying styles directly to individual HTML elements using the style attribute.</li>
+                    <li>Internal or Embedded:defined within the HTML document's style element</li>
+                    <li> External:  contains separate CSS files that contain only style properties with the help of tag attributes </li>
+                </ol>
+                <hr>
+                <h3>Inline CSS</h3>
+                <pre><code>
+&lt;h1 style="color: blue; font-size: 30px;"&gt;
+    This is a heading with inline CSS
+&lt;/h1&gt;
+
+&lt;p style="color: green;"&gt;
+    Inline CSS applies styles directly to an element.
+&lt;/p&gt;
+</code></pre>
+                <hr>
+                <h3>Embedded CSS</h3>
+                <pre><code>
+&lt;head&gt;
+    &lt;style&gt;
+        h1 {
+            color: purple;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;h1&gt;This heading is styled using internal CSS&lt;/h1&gt;
+    &lt;p&gt;Internal CSS is written inside the &lt;style&gt; tag.&lt;/p&gt;
+&lt;/body&gt;
+</code></pre>
+<hr>
+                <h3>External CSS</h3>
+                <pre><code>
+&lt;head&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;h1&gt;This heading is styled using an external CSS file&lt;/h1&gt;
+    &lt;p&gt;External CSS keeps styling separate from HTML.&lt;/p&gt;
+&lt;/body&gt;
+</code></pre>
+
+                <p><a href="https://www.geeksforgeeks.org/css/css-introduction/" target="_blank">Visit this page to learn more about CSS</a></p>
+            </section>
+
+            <!-- JAVASCRIPT SECTION -->
+            <section id="js">
+                <h2>What is JavaScript?</h2>
+                <p>JavaScript is a powerful and flexible programming language for the web that is widely used to make websites interactive and dynamic. JavaScript can also able to change or update HTML and CSS dynamically. JavaScript can also run on servers using tools like Node.js, allowing developers to build entire applications with it.</p>
+                <img src="https://cdn.educba.com/academy/wp-content/uploads/2019/10/features-of-javascript.png">
+                <h3>Ways to add JavaScript:</h3>
+                <ul>
+                    <li>Inline JavaScript</li>
+                    <li>Internal JavaScript using the &lt;script&gt; tag</li>
+                    <li>External JavaScript file</li>
+                </ul>
+                <hr>
+                <h4>Inline JavaScript</h4>
+                <pre><code>
+&lt;button onclick="alert('Hello! This is inline JavaScript.')"&gt;
+    Click Me
+&lt;/button&gt;
+</code></pre>
+<hr>
+                <h4>Internal JavaScript</h4>
+                <pre><code>
+&lt;head&gt;
+    &lt;script&gt;
+        function showMessage() {
+            alert("This message comes from internal JavaScript!");
+        }
+    &lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;button onclick="showMessage()"&gt;Click Me&lt;/button&gt;
+&lt;/body&gt;
+</code></pre>
+
+<hr>
+                <h4>External JavaScript</h4>
+                <pre><code>
+&lt;head&gt;
+    &lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;button onclick="greet()"&gt;Click Me&lt;/button&gt;
+&lt;/body&gt;
+</code></pre>
+
+                <h5>This part goes to your JS file</h5>
+<pre><code>
+// script.js file
+
+function greet() {
+    alert("Hello! This JavaScript is from an external file.");
+}
+</code></pre>
+                 <p><a href="https://www.geeksforgeeks.org/javascript/what-is-javascript/">Visit this page to learn more about JS</a></p>
+
+
+            </section>
+
+            <!-- FORM SECTION -->
+            <section id="form">
+                <h2>How to Create a Survey Form</h2>
+                <p>HTML forms, defined using the form tag, are essential for collecting user input on web pages. They include interactive controls like text fields, emails, passwords, checkboxes, radios, and buttons.</p>
+                <p>Below is a video by W3Schools explaining how forms are created in html</p>
+                  <!-- This is a video embedded from youtube that serves as a visual aid for creating a form -->
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/VLeERv_dR6Q?si=6ovlSuEUgQC5RbbO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Below is a step by step guide on how to create a form</p>
+               <ol>
+    <li>Start by opening your HTML file and add the basic structure using the <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code> tags.</li>
+
+    <li>Inside the <code>&lt;body&gt;</code> section, create a <code>&lt;form&gt;</code> tag. This is where all your form elements will go.</li>
+
+    <li>Add a label and an input field for the user's name using <code>&lt;label&gt;</code> and <code>&lt;input type="text"&gt;</code>.</li>
+
+    <li>Create another label and input field for the user's email. Use <code>type="email"</code> so the browser checks for a valid email format.</li>
+
+    <li>Add a label and input field for the user's age using <code>type="number"</code>.</li>
+
+    <li>Create a question that lets the user choose one option by using radio buttons.  
+    Use the same <code>name</code> attribute so only one option can be selected.</li>
+
+    <li>Add the second radio button question for “Would you recommend my webpage?” with Yes, No, and Maybe options.</li>
+
+    <li>Finish the form by adding a <code>&lt;button type="submit"&gt;</code> or <code>&lt;input type="submit"&gt;</code> to allow users to submit their answers.</li>
+
+    <li>Save your file and open it in a browser to test the form and make sure everything appears correctly.</li>
+</ol>
+
+                <pre><code>
+&lt;form&gt;
+    &lt;label for="name"&gt;Full Name&lt;/label&gt;
+    &lt;input type="text" id="name" placeholder="Enter your full name"&gt;
+
+    &lt;label for="email"&gt;Email Address&lt;/label&gt;
+    &lt;input type="email" id="email" placeholder="example@email.com"&gt;
+
+    &lt;label for="age"&gt;Age&lt;/label&gt;
+    &lt;input type="number" id="age" placeholder="Enter your age"&gt;
+
+    &lt;p&gt;Which option best describes you?&lt;/p&gt;
+    &lt;label&gt;&lt;input type="radio" name="role"&gt; Student&lt;/label&gt;
+
+    &lt;p&gt;Would you recommend my webpage?&lt;/p&gt;
+    &lt;label&gt;&lt;input type="radio" name="recommend"&gt; Yes&lt;/label&gt;
+    &lt;label&gt;&lt;input type="radio" name="recommend"&gt; No&lt;/label&gt;
+    &lt;label&gt;&lt;input type="radio" name="recommend"&gt; Maybe&lt;/label&gt;
+
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+</code></pre>
+
+                <h4>Below is an example of a form created from the sample code above</h4>
+                <form>
+                    <label>Name</label>
+                    <input type="text" placeholder="Enter your name">
+
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter your email address">
+
+                    <label>Age</label>
+                    <input type="number" placeholder="Enter your age">
+
+                    <p>Which option best describes you?</p>
+                    <label><input type="radio" name="role"> Student</label>
+
+                    <p>Would you recommend my webpage?</p>
+                    <label><input type="radio" name="recommend"> Yes</label>
+                    <label><input type="radio" name="recommend"> No</label>
+                    <label><input type="radio" name="recommend"> Maybe</label>
+                </form>
+                
+            </section>
+            
+            <footer>
+                <p>&copy; 2025 Shantay Joahire.Interent Authoring with Lecturer Cecil White.</p>
+                <p><b>ID#: 20243179</b></p>
+                <p>References: 
+                    <a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML</a>, 
+                    <a href="https://www.geeksforgeeks.org/" target="_blank">Geeks4Geeks</a>
+                </p>
+            </footer>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>
+
+
